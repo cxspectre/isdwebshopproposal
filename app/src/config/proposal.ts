@@ -81,7 +81,7 @@ export const TIMELINE = {
     '30–45 min kickoff: confirm fulfillment model, launch categories, supplier shortlist, domain & branding',
     'Discovery Sprint: final scope + fixed timeline + final price',
   ],
-  cta: { label: 'Schedule kickoff', href: '#' },
+  cta: { label: 'Schedule kickoff', href: 'mailto:cdrefke@ie-global.net?subject=Schedule%20Kick%20Off%20Meeting...' },
 };
 
 export const PROPOSALS_LIST = [
